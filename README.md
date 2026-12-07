@@ -1,22 +1,22 @@
 # learning-hub
 
-学习仓库的总入口 —— 所有以 `-learning` 结尾的仓库都在这里。
+Every repository I keep that ends in `-learning`, indexed in one place.
 
-## 计算机基础
+## Computer Science Fundamentals
 
-| 仓库 | 说明 |
+| Repository | Notes |
 | --- | --- |
-| [computer-systems-learning](https://github.com/hellobs/computer-systems-learning) | 计算机组成原理与体系结构（本科课程） |
-| [data-structure-learning](https://github.com/hellobs/data-structure-learning) | 数据结构练习与反思 |
-| [database-learning](https://github.com/hellobs/database-learning) | 数据库技术应用（本科课程） |
+| [computer-systems-learning](https://github.com/hellobs/computer-systems-learning) | Computer Organization and Architecture — undergraduate coursework |
+| [data-structure-learning](https://github.com/hellobs/data-structure-learning) | Data structures: exercises and retrospective notes |
+| [database-learning](https://github.com/hellobs/database-learning) | Database Technology Applications — undergraduate coursework |
 
-## 语言与框架
+## Languages and Frameworks
 
-| 仓库 | 说明 |
+| Repository | Notes |
 | --- | --- |
-| [csharp-learning](https://github.com/hellobs/csharp-learning) | C# 语言学习 |
-| [fastapi-learning](https://github.com/hellobs/fastapi-learning) | FastAPI 框架学习 |
+| [csharp-learning](https://github.com/hellobs/csharp-learning) | C# language notes and exercises |
+| [fastapi-learning](https://github.com/hellobs/fastapi-learning) | Learning the FastAPI framework |
 
 ---
 
-新增学习仓库时同样以 `-learning` 结尾，然后回到这里补一行。
+New study repositories follow the same `-learning` suffix. Add a row here when one is created.
