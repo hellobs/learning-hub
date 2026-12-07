@@ -19,6 +19,12 @@ Every repository I keep that ends in `-learning`, indexed in one place.
 | [fastapi-learning](https://github.com/hellobs/fastapi-learning) | Learning the FastAPI framework |
 | [python-learning](https://github.com/hellobs/python-learning) | Python — daily practice scripts |
 
+## Machine Learning
+
+| Repository | Notes |
+| --- | --- |
+| [dl-learning](https://github.com/hellobs/dl-learning) | Deep learning notebooks — linear regression, softmax, CNN and RNN, built from scratch |
+
 ---
 
 New study repositories follow the same `-learning` suffix. Add a row here when one is created.
